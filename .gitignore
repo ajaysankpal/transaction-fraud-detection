@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+env/
+
+# Data (large / sensitive) - link to source in README instead
+data/raw/
+*.csv
+*.xlsx
+!data/processed/sample_*.csv
+
+# Power BI temp
+*.tmp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
